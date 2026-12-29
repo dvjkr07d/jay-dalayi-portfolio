@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+!.env.example
+
+# Local source documents and unedited photo inputs
+JayD_031126e.docx
+IMG_1510.jpeg
+jay_prof_pic.jpeg
